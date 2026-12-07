@@ -1,0 +1,43 @@
+{
+  "upload_type": "dataset",
+  "title": "Which appliance manuals does Europe search for most? Aggregated data (7 countries, November 2026)",
+  "description": "<p>Open aggregated data behind the study \"The manuals Europe searches for most\" by Notice Facile (https://www.notice-facile.com), a free library of more than 8 million user manuals, published on 6 December 2026.</p><p>Contents: monthly search volumes for appliance manuals in 7 European countries (France, Germany, Italy, Spain, United Kingdom, Netherlands, Poland) by appliance type and by brand (42 brands), country totals, a product-line case study, and statistics on multilingual manuals (share of French pages in manuals containing 5 languages or more).</p><p>Method: keyword data extracted 18-22 November 2026 for the manual websites tracked in each country; a query counts as a manual query when it contains a manual-related word in the local language. Multilingual statistics come from the language inventory of the Notice Facile database. Scripts to check the numbers and reproduce the figures are included. Only aggregates: no personal data.</p>",
+  "creators": [
+    {
+      "name": "Notice Facile"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "user manuals",
+    "household appliances",
+    "search volume",
+    "consumer research",
+    "multilingual documentation",
+    "Europe",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/noticefacile/appliance-manual-search-europe",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.notice-facile.com/en/blog/notices-les-plus-recherchees-europe-etude/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.notice-facile.com",
+      "relation": "isDerivedFrom",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}

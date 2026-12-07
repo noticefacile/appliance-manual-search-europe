@@ -4,7 +4,7 @@ Open data behind the study **"The manuals Europe searches for most"** by Notice 
 https://www.notice-facile.com/en/blog/notices-les-plus-recherchees-europe-etude/
 (French original: https://www.notice-facile.com/blog/notices-les-plus-recherchees-europe-etude/)
 
-Notice Facile (https://www.notice-facile.com) indexes more than 3 million user manuals (3,368,048 at the time of the study).
+Notice Facile (https://www.notice-facile.com) indexes more than 8 million user manuals.
 
 ## Contents
 

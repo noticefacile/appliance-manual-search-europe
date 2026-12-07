@@ -13,7 +13,7 @@
 This dataset contains the aggregated data behind the Notice Facile study "The manuals Europe searches for most"
 (published 6 December 2026, https://www.notice-facile.com/en/blog/notices-les-plus-recherchees-europe-etude/).
 
-Notice Facile (https://www.notice-facile.com) indexes more than 3 million user manuals. For seven countries (France,
+Notice Facile (https://www.notice-facile.com) indexes more than 8 million user manuals. For seven countries (France,
 Germany, Italy, Spain, United Kingdom, Netherlands, Poland) the dataset gives the estimated monthly Google search volume
 of manual queries ("notice", "manual", "Bedienungsanleitung", "istruzioni", ...), extracted from Semrush on 18-22 November 2026.
 

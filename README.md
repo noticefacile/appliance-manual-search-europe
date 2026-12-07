@@ -1,5 +1,7 @@
 # Appliance manual search in Europe (aggregated data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24956811.svg)](https://doi.org/10.5281/zenodo.24956811)
+
 Open data behind the study **"The manuals Europe searches for most"** by Notice Facile (published 6 December 2026):
 https://www.notice-facile.com/en/blog/notices-les-plus-recherchees-europe-etude/
 (French original: https://www.notice-facile.com/blog/notices-les-plus-recherchees-europe-etude/)
@@ -58,3 +60,9 @@ The repository only contains aggregates. No personal data, no raw user question,
 ## Licence and citation
 
 CC BY 4.0. Attribution: **"Notice Facile, notice-facile.com"** with a link to the study above. See `LICENSE` and `CITATION.cff`.
+
+### How to cite
+
+Notice Facile (2026). *Which appliance manuals does Europe search for most? Aggregated data (7 countries, November 2026)* (version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24956811
+
+This DOI always points to the latest version; the DOI of version 1.0.0 is https://doi.org/10.5281/zenodo.24956812.

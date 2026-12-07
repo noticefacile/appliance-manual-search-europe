@@ -8,6 +8,15 @@ authors:
     email: "valentin@notice-facile.com"
 date-released: 2026-12-06
 license: CC-BY-4.0
+version: "1.0.0"
+doi: "10.5281/zenodo.24956811"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24956811"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24956812"
+    description: "Version 1.0.0"
 url: "https://www.notice-facile.com/en/blog/notices-les-plus-recherchees-europe-etude/"
 repository-code: "https://github.com/noticefacile/appliance-manual-search-europe"
 keywords: [user manuals, appliances, search volume, multilingual documentation, Europe]

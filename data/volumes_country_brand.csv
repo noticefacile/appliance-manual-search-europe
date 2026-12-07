@@ -1,0 +1,245 @@
+country_code,country,brand,monthly_search_volume,n_queries
+FR,France,De'Longhi,34030,126
+FR,France,Whirlpool,30440,155
+FR,France,Bosch,23280,132
+FR,France,Valberg,18620,85
+FR,France,LEGO,17040,51
+FR,France,Candy,15750,89
+FR,France,Philips,14930,97
+FR,France,Electrolux,14790,81
+FR,France,Beko,13580,61
+FR,France,Samsung,12490,74
+FR,France,Daikin,11130,62
+FR,France,IKEA,11070,42
+FR,France,Brandt,11060,48
+FR,France,Siemens,10450,66
+FR,France,Mitsubishi,9300,52
+FR,France,Indesit,9260,60
+FR,France,Playmobil,7860,61
+FR,France,Krups,6380,41
+FR,France,Hotpoint,6220,44
+FR,France,Silvercrest,6010,54
+FR,France,Bestway,5220,28
+FR,France,Gigaset,4330,29
+FR,France,Toyota,4210,20
+FR,France,Smeg,4040,26
+FR,France,LG,3910,27
+FR,France,Haier,2880,19
+FR,France,Panasonic,2460,15
+FR,France,Casio,1800,15
+FR,France,Honeywell,1780,10
+FR,France,Neff,1210,9
+FR,France,Miele,1010,10
+FR,France,Sharp,870,9
+FR,France,AEG,810,8
+FR,France,Dyson,510,3
+FR,France,Tefal,510,3
+FR,France,Cecotec,480,6
+FR,France,Amica,250,2
+DE,Germany,Bosch,40890,229
+DE,Germany,De'Longhi,35880,109
+DE,Germany,Siemens,35050,170
+DE,Germany,Philips,30660,142
+DE,Germany,Playmobil,26800,119
+DE,Germany,Gigaset,21860,97
+DE,Germany,AEG,21020,119
+DE,Germany,Bestway,17290,57
+DE,Germany,IKEA,15680,66
+DE,Germany,Bauknecht,14730,64
+DE,Germany,Samsung,12710,48
+DE,Germany,Miele,11790,45
+DE,Germany,Panasonic,9470,41
+DE,Germany,Tefal,7990,41
+DE,Germany,LG,7470,34
+DE,Germany,Krups,6980,35
+DE,Germany,Silvercrest,5460,38
+DE,Germany,Neff,4490,22
+DE,Germany,Dyson,3680,13
+DE,Germany,Mitsubishi,2650,14
+DE,Germany,Sharp,2370,14
+DE,Germany,Beko,2350,20
+DE,Germany,LEGO,1590,12
+DE,Germany,Honeywell,1300,10
+DE,Germany,Haier,1090,6
+DE,Germany,Hoover,1050,6
+DE,Germany,Whirlpool,1000,8
+DE,Germany,Amica,950,9
+DE,Germany,Casio,840,9
+DE,Germany,Candy,540,5
+DE,Germany,Daikin,470,5
+DE,Germany,Toyota,350,2
+DE,Germany,Electrolux,140,1
+DE,Germany,Teka,90,1
+IT,Italy,Candy,30930,113
+IT,Italy,Whirlpool,16180,79
+IT,Italy,Perry,15360,28
+IT,Italy,Electrolux,13740,62
+IT,Italy,Hotpoint,12740,59
+IT,Italy,Indesit,10950,51
+IT,Italy,Samsung,9840,56
+IT,Italy,LEGO,9380,40
+IT,Italy,De'Longhi,8810,68
+IT,Italy,Bosch,8540,50
+IT,Italy,Smeg,8440,32
+IT,Italy,Beko,7190,37
+IT,Italy,Mitsubishi,6980,26
+IT,Italy,Philips,5510,36
+IT,Italy,Hoover,5240,29
+IT,Italy,IKEA,4740,25
+IT,Italy,Bestway,4400,23
+IT,Italy,Haier,3980,23
+IT,Italy,Panasonic,3400,18
+IT,Italy,Daikin,2870,12
+IT,Italy,LG,2580,19
+IT,Italy,Dyson,2500,24
+IT,Italy,Siemens,2100,12
+IT,Italy,Toyota,2100,11
+IT,Italy,AEG,1660,16
+IT,Italy,Honeywell,1570,12
+IT,Italy,Silvercrest,1550,14
+IT,Italy,Miele,1420,13
+IT,Italy,Krups,970,5
+IT,Italy,Bauknecht,750,7
+IT,Italy,Gigaset,550,5
+IT,Italy,Casio,540,6
+IT,Italy,Cecotec,530,5
+IT,Italy,Neff,480,4
+IT,Italy,Tefal,310,3
+IT,Italy,Sharp,280,2
+ES,Spain,De'Longhi,8650,60
+ES,Spain,Bosch,8460,80
+ES,Spain,Balay,8350,61
+ES,Spain,Candy,6520,62
+ES,Spain,Daikin,6100,48
+ES,Spain,Beko,5990,52
+ES,Spain,Siemens,4740,53
+ES,Spain,Mitsubishi,4630,41
+ES,Spain,LG,4270,55
+ES,Spain,Whirlpool,3910,29
+ES,Spain,Haier,3720,50
+ES,Spain,Cecotec,3630,46
+ES,Spain,Teka,3440,26
+ES,Spain,Indesit,3070,25
+ES,Spain,Samsung,1910,25
+ES,Spain,IKEA,1870,13
+ES,Spain,Krups,1840,23
+ES,Spain,AEG,1650,22
+ES,Spain,Philips,1540,25
+ES,Spain,Panasonic,1370,22
+ES,Spain,LEGO,1250,12
+ES,Spain,Toyota,1120,12
+ES,Spain,Honeywell,1030,13
+ES,Spain,Bestway,990,20
+ES,Spain,Casio,890,11
+ES,Spain,Electrolux,730,11
+ES,Spain,Dyson,680,8
+ES,Spain,Silvercrest,670,10
+ES,Spain,Hoover,490,6
+ES,Spain,Gigaset,420,5
+ES,Spain,Perry,270,5
+ES,Spain,Miele,250,6
+ES,Spain,Smeg,230,4
+ES,Spain,Tefal,160,3
+ES,Spain,Hotpoint,130,3
+ES,Spain,Neff,120,3
+ES,Spain,Playmobil,40,1
+GB,United Kingdom,Bosch,27020,126
+GB,United Kingdom,Hotpoint,25550,97
+GB,United Kingdom,Indesit,21730,70
+GB,United Kingdom,Beko,18670,63
+GB,United Kingdom,IKEA,16960,71
+GB,United Kingdom,Honeywell,14930,61
+GB,United Kingdom,LEGO,13090,51
+GB,United Kingdom,De'Longhi,11810,48
+GB,United Kingdom,Dyson,10040,55
+GB,United Kingdom,Lamona,9900,27
+GB,United Kingdom,Neff,9060,36
+GB,United Kingdom,AEG,8570,35
+GB,United Kingdom,Hoover,8560,44
+GB,United Kingdom,Panasonic,7720,42
+GB,United Kingdom,Samsung,7340,37
+GB,United Kingdom,Smeg,6040,27
+GB,United Kingdom,LG,5690,36
+GB,United Kingdom,Candy,4430,25
+GB,United Kingdom,Whirlpool,4390,31
+GB,United Kingdom,Daikin,3550,16
+GB,United Kingdom,Haier,2750,16
+GB,United Kingdom,Siemens,2420,17
+GB,United Kingdom,Electrolux,2360,12
+GB,United Kingdom,Miele,1990,14
+GB,United Kingdom,Toyota,1640,10
+GB,United Kingdom,Casio,1460,10
+GB,United Kingdom,Playmobil,990,7
+GB,United Kingdom,Bestway,950,7
+GB,United Kingdom,Krups,650,4
+GB,United Kingdom,Tefal,640,5
+GB,United Kingdom,Sharp,560,4
+GB,United Kingdom,Mitsubishi,530,4
+GB,United Kingdom,Philips,260,1
+NL,Netherlands,Philips,15770,99
+NL,Netherlands,Bosch,12580,115
+NL,Netherlands,Honeywell,11090,73
+NL,Netherlands,Siemens,8750,80
+NL,Netherlands,IKEA,8690,54
+NL,Netherlands,De'Longhi,6250,33
+NL,Netherlands,Samsung,4930,41
+NL,Netherlands,Whirlpool,4470,31
+NL,Netherlands,Mitsubishi,4310,25
+NL,Netherlands,AEG,3270,35
+NL,Netherlands,LEGO,3080,42
+NL,Netherlands,Krups,2160,17
+NL,Netherlands,Miele,2140,24
+NL,Netherlands,Gigaset,2050,24
+NL,Netherlands,LG,1930,18
+NL,Netherlands,Bestway,1910,21
+NL,Netherlands,Toyota,1830,18
+NL,Netherlands,Beko,1550,15
+NL,Netherlands,Playmobil,1500,14
+NL,Netherlands,Panasonic,1140,11
+NL,Netherlands,Daikin,1100,5
+NL,Netherlands,Indesit,850,6
+NL,Netherlands,Smeg,850,6
+NL,Netherlands,Sharp,810,9
+NL,Netherlands,Tefal,680,10
+NL,Netherlands,Bauknecht,590,5
+NL,Netherlands,Dyson,540,9
+NL,Netherlands,Silvercrest,470,8
+NL,Netherlands,Neff,150,3
+NL,Netherlands,Candy,50,1
+NL,Netherlands,Casio,50,1
+NL,Netherlands,Valberg,40,1
+NL,Netherlands,Electrolux,40,1
+NL,Netherlands,Haier,40,1
+PL,Poland,Bosch,8620,123
+PL,Poland,Electrolux,7590,48
+PL,Poland,Whirlpool,7270,41
+PL,Poland,De'Longhi,6930,40
+PL,Poland,Amica,6510,84
+PL,Poland,Beko,5330,76
+PL,Poland,LEGO,4610,77
+PL,Poland,Samsung,4090,37
+PL,Poland,Bestway,4090,42
+PL,Poland,Casio,3910,82
+PL,Poland,Candy,3420,34
+PL,Poland,Philips,3340,27
+PL,Poland,IKEA,1800,27
+PL,Poland,Silvercrest,1730,19
+PL,Poland,Krups,1380,9
+PL,Poland,Indesit,1290,11
+PL,Poland,Toyota,1190,10
+PL,Poland,Tefal,1030,9
+PL,Poland,Haier,960,8
+PL,Poland,Hotpoint,840,10
+PL,Poland,Siemens,630,10
+PL,Poland,LG,600,8
+PL,Poland,AEG,410,10
+PL,Poland,Sharp,370,6
+PL,Poland,Mitsubishi,260,5
+PL,Poland,Panasonic,210,4
+PL,Poland,Daikin,200,3
+PL,Poland,Miele,180,2
+PL,Poland,Gigaset,170,3
+PL,Poland,Smeg,170,1
+PL,Poland,Honeywell,150,2
+PL,Poland,Playmobil,40,1
+PL,Poland,Hoover,40,1

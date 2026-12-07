@@ -1,0 +1,137 @@
+country_code,country,device_type,monthly_search_volume,n_queries,rank_in_country
+FR,France,dishwasher,61310,291,1
+FR,France,oven,59610,290,2
+FR,France,heating_thermostat,57350,340,3
+FR,France,coffee_machine,44810,201,4
+FR,France,air_conditioner,34650,230,5
+FR,France,washing_machine,30650,194,6
+FR,France,car,29320,170,7
+FR,France,phone,27090,160,8
+FR,France,toys_consoles,26060,121,9
+FR,France,sewing_machine,15290,64,10
+FR,France,air_fryer,12850,73,11
+FR,France,refrigerator,12690,100,12
+FR,France,watch_clock,11200,97,13
+FR,France,tv,10570,76,14
+FR,France,microwave,7820,67,15
+FR,France,tumble_dryer,7020,62,16
+FR,France,printer,6950,52,17
+FR,France,vacuum_cleaner,3710,36,18
+FR,France,lawn_mower,2980,23,19
+FR,France,food_processor,2580,19,20
+DE,Germany,coffee_machine,64300,262,1
+DE,Germany,tv,35460,152,2
+DE,Germany,phone,33210,173,3
+DE,Germany,toys_consoles,29460,135,4
+DE,Germany,oven,23090,89,5
+DE,Germany,washing_machine,22520,115,6
+DE,Germany,car,16420,101,7
+DE,Germany,dishwasher,16410,74,8
+DE,Germany,watch_clock,14180,95,9
+DE,Germany,heating_thermostat,12890,77,10
+DE,Germany,tumble_dryer,11130,58,11
+DE,Germany,microwave,7280,51,12
+DE,Germany,air_fryer,7050,22,13
+DE,Germany,refrigerator,7020,43,14
+DE,Germany,printer,6730,51,15
+DE,Germany,sewing_machine,6300,47,16
+DE,Germany,air_conditioner,6070,40,17
+DE,Germany,vacuum_cleaner,4470,17,18
+DE,Germany,food_processor,2770,19,19
+DE,Germany,lawn_mower,900,10,20
+IT,Italy,heating_thermostat,64670,264,1
+IT,Italy,washing_machine,42950,213,2
+IT,Italy,dishwasher,28610,126,3
+IT,Italy,oven,24900,117,4
+IT,Italy,air_conditioner,16290,79,5
+IT,Italy,coffee_machine,12500,95,6
+IT,Italy,tumble_dryer,11920,77,7
+IT,Italy,refrigerator,11630,68,8
+IT,Italy,toys_consoles,9540,42,9
+IT,Italy,car,8940,47,10
+IT,Italy,microwave,7180,36,11
+IT,Italy,air_fryer,5210,38,12
+IT,Italy,vacuum_cleaner,4410,35,13
+IT,Italy,tv,4250,29,14
+IT,Italy,watch_clock,3400,27,15
+IT,Italy,phone,2430,16,16
+IT,Italy,sewing_machine,2380,14,17
+IT,Italy,printer,970,8,18
+ES,Spain,washing_machine,22030,221,1
+ES,Spain,air_conditioner,18070,196,2
+ES,Spain,coffee_machine,12200,102,3
+ES,Spain,heating_thermostat,12030,126,4
+ES,Spain,car,11910,134,5
+ES,Spain,oven,11170,98,6
+ES,Spain,dishwasher,10180,89,7
+ES,Spain,tv,3910,45,8
+ES,Spain,refrigerator,3460,36,9
+ES,Spain,sewing_machine,3440,34,10
+ES,Spain,tumble_dryer,3120,45,11
+ES,Spain,vacuum_cleaner,2360,25,12
+ES,Spain,watch_clock,2050,28,13
+ES,Spain,phone,1820,21,14
+ES,Spain,toys_consoles,1290,13,15
+ES,Spain,air_fryer,880,10,16
+ES,Spain,lawn_mower,160,2,17
+ES,Spain,printer,120,3,18
+ES,Spain,food_processor,80,2,19
+GB,United Kingdom,heating_thermostat,53820,207,1
+GB,United Kingdom,washing_machine,38680,144,2
+GB,United Kingdom,oven,36850,141,3
+GB,United Kingdom,dishwasher,32410,139,4
+GB,United Kingdom,coffee_machine,26040,109,5
+GB,United Kingdom,tumble_dryer,15850,76,6
+GB,United Kingdom,car,14590,78,7
+GB,United Kingdom,toys_consoles,14190,59,8
+GB,United Kingdom,vacuum_cleaner,10890,61,9
+GB,United Kingdom,phone,7410,41,10
+GB,United Kingdom,microwave,7310,43,11
+GB,United Kingdom,refrigerator,6910,35,12
+GB,United Kingdom,tv,5980,35,13
+GB,United Kingdom,air_conditioner,4860,25,14
+GB,United Kingdom,lawn_mower,4430,7,15
+GB,United Kingdom,sewing_machine,2980,18,16
+GB,United Kingdom,watch_clock,2140,15,17
+GB,United Kingdom,air_fryer,1710,8,18
+GB,United Kingdom,printer,1050,7,19
+GB,United Kingdom,food_processor,630,3,20
+NL,Netherlands,coffee_machine,13280,93,1
+NL,Netherlands,air_conditioner,9480,86,2
+NL,Netherlands,air_fryer,9280,37,3
+NL,Netherlands,oven,9060,74,4
+NL,Netherlands,dishwasher,8690,67,5
+NL,Netherlands,washing_machine,7460,78,6
+NL,Netherlands,car,7080,83,7
+NL,Netherlands,microwave,5140,44,8
+NL,Netherlands,toys_consoles,4930,62,9
+NL,Netherlands,tumble_dryer,3180,21,10
+NL,Netherlands,phone,2860,32,11
+NL,Netherlands,sewing_machine,2430,26,12
+NL,Netherlands,tv,2060,25,13
+NL,Netherlands,refrigerator,1480,12,14
+NL,Netherlands,heating_thermostat,830,13,15
+NL,Netherlands,vacuum_cleaner,590,10,16
+NL,Netherlands,printer,300,5,17
+NL,Netherlands,watch_clock,240,4,18
+NL,Netherlands,food_processor,210,5,19
+NL,Netherlands,lawn_mower,90,1,20
+PL,Poland,washing_machine,13390,89,1
+PL,Poland,coffee_machine,11760,78,2
+PL,Poland,dishwasher,9470,62,3
+PL,Poland,car,9340,163,4
+PL,Poland,oven,6830,45,5
+PL,Poland,watch_clock,4890,97,6
+PL,Poland,toys_consoles,4600,79,7
+PL,Poland,refrigerator,3370,30,8
+PL,Poland,air_conditioner,2470,27,9
+PL,Poland,air_fryer,1870,8,10
+PL,Poland,phone,1390,13,11
+PL,Poland,heating_thermostat,1220,13,12
+PL,Poland,tumble_dryer,1190,12,13
+PL,Poland,microwave,950,13,14
+PL,Poland,sewing_machine,710,9,15
+PL,Poland,vacuum_cleaner,660,7,16
+PL,Poland,printer,620,16,17
+PL,Poland,tv,220,2,18
+PL,Poland,lawn_mower,50,1,19
